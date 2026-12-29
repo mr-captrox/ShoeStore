@@ -1,0 +1,180 @@
+{
+  "categories": [
+    { "name": "Running", "slug": "running" },
+    { "name": "Formal", "slug": "formal" },
+    { "name": "Outdoor", "slug": "outdoor" },
+    { "name": "Sneakers", "slug": "sneakers" },
+    { "name": "Sandals", "slug": "sandals" },
+    { "name": "Sports", "slug": "sports" }
+  ],
+  "products": [
+    {
+      "slug": "mens-running-shoes",
+      "name": "Men's Running Shoes",
+      "category": "running",
+      "price": "1500.00",
+      "stock": 24,
+      "sizes": [38, 39, 40, 41, 42],
+      "features": [
+        "Lightweight design",
+        "Shock-absorbing midsole",
+        "Rubber outsole",
+        "Machine washable"
+      ],
+      "description": "High-performance running shoes with a breathable mesh upper. Built for daily runs and long walks, with a midsole that soaks up the pavement.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Running Shoes — side view",
+        "Men's Running Shoes — alternate angle",
+        "Men's Running Shoes — top view"
+      ]
+    },
+    {
+      "slug": "mens-leather-loafers",
+      "name": "Men's Leather Loafers",
+      "category": "formal",
+      "price": "2200.00",
+      "stock": 18,
+      "sizes": [39, 40, 41, 42, 43],
+      "features": [
+        "Premium leather",
+        "Slip-on style",
+        "Cushioned insole",
+        "Durable outsole"
+      ],
+      "description": "Elegant leather loafers for office days and casual outings alike. Slip them on and you are out the door.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Leather Loafers — side view",
+        "Men's Leather Loafers — alternate angle",
+        "Men's Leather Loafers — top view"
+      ]
+    },
+    {
+      "slug": "mens-hiking-boots",
+      "name": "Men's Hiking Boots",
+      "category": "outdoor",
+      "price": "3000.00",
+      "stock": 12,
+      "sizes": [40, 41, 42, 43, 44],
+      "features": [
+        "Water-resistant",
+        "Ankle support",
+        "Thick rubber sole",
+        "Reinforced toe"
+      ],
+      "description": "Rugged boots designed for tough terrain and long treks, with ankle support and a thick rubber sole for rocky trails.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Hiking Boots — side view",
+        "Men's Hiking Boots — alternate angle",
+        "Men's Hiking Boots — top view"
+      ]
+    },
+    {
+      "slug": "mens-casual-sneakers",
+      "name": "Men's Casual Sneakers",
+      "category": "sneakers",
+      "price": "1800.00",
+      "stock": 30,
+      "sizes": [38, 39, 40, 41, 42],
+      "features": [
+        "Stylish design",
+        "Padded collar",
+        "Breathable fabric",
+        "Flexible sole"
+      ],
+      "description": "Trendy sneakers for everyday use with modern styling. A padded collar, breathable fabric and a flexible sole keep them comfortable from morning to night.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Casual Sneakers — side view",
+        "Men's Casual Sneakers — alternate angle",
+        "Men's Casual Sneakers — top view"
+      ]
+    },
+    {
+      "slug": "mens-formal-oxford-shoes",
+      "name": "Men's Formal Oxford Shoes",
+      "category": "formal",
+      "price": "2700.00",
+      "stock": 15,
+      "sizes": [39, 40, 41, 42, 43],
+      "features": [
+        "Polished leather",
+        "Lace-up closure",
+        "Comfort lining",
+        "Anti-slip sole"
+      ],
+      "description": "Classic oxford shoes for formal occasions, with polished leather, a lace-up closure and a comfort lining that holds up through long events.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Formal Oxford Shoes — side view",
+        "Men's Formal Oxford Shoes — alternate angle",
+        "Men's Formal Oxford Shoes — top view"
+      ]
+    },
+    {
+      "slug": "mens-slide-sandals",
+      "name": "Men's Slide Sandals",
+      "category": "sandals",
+      "price": "900.00",
+      "stock": 40,
+      "sizes": [40, 41, 42, 43, 44],
+      "features": [
+        "Soft footbed",
+        "Slip-on design",
+        "Waterproof material",
+        "Textured sole"
+      ],
+      "description": "Comfortable slide sandals for the house, the pool or a quick walk to the shop, with a soft footbed and a textured sole.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Slide Sandals — side view",
+        "Men's Slide Sandals — alternate angle",
+        "Men's Slide Sandals — top view"
+      ]
+    },
+    {
+      "slug": "mens-sports-cleats",
+      "name": "Men's Sports Cleats",
+      "category": "sports",
+      "price": "2500.00",
+      "stock": 14,
+      "sizes": [39, 40, 41, 42, 43],
+      "features": [
+        "Firm-ground studs",
+        "Synthetic upper",
+        "Lace-up fit",
+        "Enhanced traction"
+      ],
+      "description": "Performance cleats for field sports, with firm-ground studs and a snug lace-up fit for sharp turns and quick starts.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Sports Cleats — side view",
+        "Men's Sports Cleats — alternate angle",
+        "Men's Sports Cleats — top view"
+      ]
+    },
+    {
+      "slug": "mens-canvas-slip-ons",
+      "name": "Men's Canvas Slip-ons",
+      "category": "sneakers",
+      "price": "1300.00",
+      "stock": 26,
+      "sizes": [38, 39, 40, 41, 42],
+      "features": [
+        "Canvas upper",
+        "Elastic goring",
+        "Lightweight sole",
+        "Breathable interior"
+      ],
+      "description": "Easy-to-wear canvas slip-ons for casual outfits, with elastic goring and a lightweight sole you can wear all day.",
+      "images": ["01.jpg", "02.jpg", "03.jpg"],
+      "image_alts": [
+        "Men's Canvas Slip-ons — side view",
+        "Men's Canvas Slip-ons — alternate angle",
+        "Men's Canvas Slip-ons — top view"
+      ]
+    }
+  ]
+}

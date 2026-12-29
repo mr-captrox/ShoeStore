@@ -1,0 +1,56 @@
+# --- Python / Django ---------------------------------------------------------
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local configuration and secrets (commit the .env.example templates instead)
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-journal
+
+# Generated backend files
+backend/staticfiles/
+backend/media/
+backend/*.log
+backend/logs/
+
+# --- Node / frontend ---------------------------------------------------------
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend local env files (templates are allowed)
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# --- Local project notes (not part of the app) -------------------------------
+_review/
+
+# --- Editors / OS ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
