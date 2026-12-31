@@ -24,6 +24,7 @@
 </p>
 
 <p align="center">
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#features">Features</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#architecture">Architecture</a> ·
@@ -32,6 +33,9 @@
   <a href="#deployment">Deployment</a>
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/home.jpg" alt="ShoeStore storefront home page with hero, featured product and category tiles" width="100%" />
+</p>
 
 ## Overview
 
@@ -46,6 +50,15 @@ staff dashboard on the front.
 - **Under the hood:** checkout is server-authoritative. The browser sends only product IDs, sizes
   and quantities; prices, delivery fees, stock checks, row-locked stock decrements and order
   numbers are all computed inside a PostgreSQL transaction.
+
+## Screenshots
+
+| Catalogue | Product detail |
+| :---: | :---: |
+| <a href="docs/screenshots/products.jpg"><img src="docs/screenshots/products.jpg" alt="Product catalogue with search, category chips and sorting" width="100%" /></a><br/>**Catalogue** — search, category filters, sorting and stock-aware cards | <a href="docs/screenshots/product-detail.jpg"><img src="docs/screenshots/product-detail.jpg" alt="Product detail page with gallery, features and EU size selector" width="100%" /></a><br/>**Product detail** — gallery, features, EU sizes and related pairs |
+| <a href="docs/screenshots/cart.jpg"><img src="docs/screenshots/cart.jpg" alt="Shopping cart with quantity controls and order summary" width="100%" /></a><br/>**Cart** — persistent lines, live totals and free-delivery progress | <a href="docs/screenshots/checkout.jpg"><img src="docs/screenshots/checkout.jpg" alt="Guest checkout form with delivery details and order summary" width="100%" /></a><br/>**Checkout** — guest details, validation and server-verified totals |
+| <a href="docs/screenshots/about.jpg"><img src="docs/screenshots/about.jpg" alt="About ShoeStore page with store values and order steps" width="100%" /></a><br/>**About** — the store story and ordering steps | <a href="docs/screenshots/admin-orders.jpg"><img src="docs/screenshots/admin-orders.jpg" alt="Team dashboard order queue" width="100%" /></a><br/>**Team dashboard** — order queue with statuses and search |
+| <a href="docs/screenshots/admin-digest.jpg"><img src="docs/screenshots/admin-digest.jpg" alt="Daily operations digest in the team dashboard" width="100%" /></a><br/>**Daily digest** — sales snapshot, top products and low-stock alerts | <a href="docs/screenshots/mobile-home.jpg"><img src="docs/screenshots/mobile-home.jpg" alt="ShoeStore home page on a mobile viewport" width="100%" /></a><br/>**Mobile storefront** — responsive navigation, hero and product hero card |
 
 ## Features
 
@@ -148,6 +161,7 @@ ShoeStore/
 │   ├── vite.config.ts
 │   ├── eslint.config.js
 │   └── .env.example
+├── docs/screenshots/        # README screenshots
 ├── .github/workflows/       # ci.yml, pages.yml
 ├── render.yaml              # Render Blueprint (API + PostgreSQL)
 ├── .editorconfig
