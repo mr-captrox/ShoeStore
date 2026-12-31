@@ -10,6 +10,8 @@
   <a href="https://github.com/mr-captrox/ShoeStore/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mr-captrox/ShoeStore/ci.yml?branch=main&label=CI&style=flat-square&logo=githubactions&logoColor=white" alt="CI status" /></a>
   <a href="https://github.com/mr-captrox/ShoeStore/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/mr-captrox/ShoeStore/pages.yml?branch=main&label=Deploy%20Pages&style=flat-square&logo=githubpages&logoColor=white" alt="Deploy Pages status" /></a>
   <a href="https://mr-captrox.github.io/ShoeStore/"><img src="https://img.shields.io/badge/storefront-GitHub%20Pages-d35400?style=flat-square&logo=githubpages&logoColor=white" alt="Storefront on GitHub Pages" /></a>
+  <a href="https://github.com/mr-captrox/ShoeStore/actions/workflows/security.yml"><img src="https://img.shields.io/github/actions/workflow/status/mr-captrox/ShoeStore/security.yml?branch=main&label=Security&style=flat-square&logo=githubactions&logoColor=white" alt="Security workflow status" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT License" /></a>
 </p>
 
 <p align="center">
@@ -162,8 +164,15 @@ ShoeStore/
 │   ├── eslint.config.js
 │   └── .env.example
 ├── docs/screenshots/        # README screenshots
-├── .github/workflows/       # ci.yml, pages.yml
+├── .github/
+│   ├── ISSUE_TEMPLATE/      # bug report, feature request, security contact link
+│   ├── workflows/           # ci.yml, security.yml, pages.yml
+│   ├── dependabot.yml       # grouped pip, npm and GitHub Actions updates
+│   └── pull_request_template.md
 ├── render.yaml              # Render Blueprint (API + PostgreSQL)
+├── CONTRIBUTING.md          # development workflow and pull request guidelines
+├── SECURITY.md              # vulnerability reporting policy
+├── LICENSE                  # MIT
 ├── .editorconfig
 └── .gitignore
 ```
@@ -450,9 +459,12 @@ npm run typecheck
 npm run build
 ```
 
-GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs these checks on
-pushes to `main` (and `rewrite/**` branches) and on pull requests against PostgreSQL 15 and Redis
-7 services.
+GitHub Actions runs [`ci.yml`](.github/workflows/ci.yml) on pushes to `main` and on pull
+requests against PostgreSQL 15 and Redis 7 services, and [`security.yml`](.github/workflows/security.yml)
+audits Python and npm dependencies on pushes, pull requests and a weekly schedule.
+[`dependabot.yml`](.github/dependabot.yml) keeps Python packages, npm packages and GitHub Actions
+up to date. `main` is protected: changes land through pull requests and must pass all required
+checks before merging.
 
 ## Deployment
 
@@ -503,6 +515,12 @@ services.
 - Guest order lookup is not public; the confirmation page displays the receipt returned when the
   order is placed.
 - The starter catalogue contains the original eight men's products and 24 supplied photos.
+
+## Contributing & security
+
+Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) for local setup, required
+checks and the pull request process. Please report vulnerabilities privately as described in
+[`SECURITY.md`](SECURITY.md). This project is released under the [MIT License](LICENSE).
 
 ## Credits
 
