@@ -1,3 +1,4 @@
+import { Minus, Plus } from 'lucide-react';
 import { MAX_ORDER_QUANTITY } from '../lib/storeConfig';
 
 interface QuantityStepperProps {
@@ -9,7 +10,7 @@ interface QuantityStepperProps {
 }
 
 const STEPPER_BUTTON =
-  'h-[2.15rem] w-[2.15rem] cursor-pointer rounded-[0.3rem] border border-line-strong bg-quantity text-[1.05rem] leading-none text-ink enabled:hover:border-accent enabled:hover:text-accent disabled:cursor-not-allowed disabled:opacity-45';
+  'flex h-9 w-9 cursor-pointer items-center justify-center rounded-xl border border-line-strong bg-white text-ink transition-colors enabled:hover:border-accent enabled:hover:bg-accent-soft enabled:hover:text-accent disabled:cursor-not-allowed disabled:opacity-45';
 
 export function QuantityStepper({
   quantity,
@@ -30,7 +31,7 @@ export function QuantityStepper({
   };
 
   return (
-    <div className="inline-flex items-center">
+    <div className="inline-flex items-center rounded-2xl border border-line bg-well/60 p-1">
       <button
         type="button"
         className={STEPPER_BUTTON}
@@ -38,12 +39,12 @@ export function QuantityStepper({
         disabled={decreaseDisabled}
         aria-label="Decrease quantity"
       >
-        −
+        <Minus size={15} strokeWidth={2.4} aria-hidden="true" />
       </button>
       <input
         type="number"
         inputMode="numeric"
-        className="mx-[0.35rem] h-[2.15rem] w-12 rounded-[0.3rem] border border-line-strong bg-white text-center font-semibold text-ink [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+        className="mx-1.5 h-9 w-11 rounded-xl border border-line-strong bg-white text-center text-[0.95rem] font-bold text-ink [appearance:textfield] focus:border-accent focus:outline-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
         value={quantity}
         min={min}
         max={max}
@@ -58,7 +59,7 @@ export function QuantityStepper({
         disabled={increaseDisabled}
         aria-label="Increase quantity"
       >
-        +
+        <Plus size={15} strokeWidth={2.4} aria-hidden="true" />
       </button>
     </div>
   );

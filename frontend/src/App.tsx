@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom';
+import { Toaster } from 'sonner';
 import { AdminLayout } from './components/admin/AdminLayout';
 import { RequireRole } from './components/admin/RequireRole';
 import { RequireTeam } from './components/admin/RequireTeam';
@@ -51,6 +52,20 @@ export function App() {
   return (
     <>
       <ScrollToTop />
+      <Toaster
+        position="bottom-right"
+        closeButton
+        toastOptions={{
+          style: {
+            background: '#ffffff',
+            color: '#1a1a1a',
+            border: '1px solid #e8e0d4',
+            borderRadius: '1rem',
+            fontFamily: 'var(--font-sans)',
+            boxShadow: '0 18px 40px -18px rgb(26 26 26 / 0.3)',
+          },
+        }}
+      />
       <Routes>
         <Route path="/admin/login" element={<AdminLoginPage />} />
         <Route element={<RequireTeam />}>

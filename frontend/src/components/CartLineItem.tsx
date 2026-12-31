@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { Trash2 } from 'lucide-react';
 import type { Product } from '../types/api';
 import { formatBDT, formatMinorUnits, toMinorUnits } from '../lib/money';
 import { LINK_BUTTON } from '../lib/ui';
@@ -22,23 +24,35 @@ export function CartLineItem({
   const lineTotalMinor = toMinorUnits(product.price) * quantity;
 
   return (
-    <div className="flex items-center gap-[0.9rem] border-b border-line py-4 last:border-b-0">
-      {image ? (
-        <img
-          src={image}
-          alt={product.name}
-          className="h-[84px] w-[84px] flex-none basis-[84px] rounded-[0.5rem] bg-well object-cover"
-        />
-      ) : (
-        <div
-          className="block h-[84px] w-[84px] flex-none basis-[84px] rounded-[0.5rem] bg-well"
-          aria-hidden="true"
-        />
-      )}
+    <div className="flex flex-wrap items-center gap-4 border-b border-line py-5 first:pt-1 last:border-b-0 last:pb-1 sm:flex-nowrap">
+      <Link
+        to={`/products/${product.slug}`}
+        className="block h-[92px] w-[92px] flex-none overflow-hidden rounded-2xl border border-line bg-well no-underline"
+        aria-label={`View ${product.name}`}
+      >
+        {image ? (
+          <img src={image} alt={product.name} className="h-full w-full object-cover" />
+        ) : (
+          <span className="flex h-full w-full items-center justify-center font-display text-muted">
+            ShoeStore
+          </span>
+        )}
+      </Link>
+
       <div className="min-w-0 flex-1">
-        <div className="font-bold">{product.name}</div>
-        <div className="mt-[0.1rem] mb-[0.35rem] text-[0.82rem] text-muted">
-          Size: {size ?? 'One size'} · {formatBDT(product.price)} each
+        <div className="mb-1 flex flex-wrap items-center gap-2">
+          <Link
+            to={`/products/${product.slug}`}
+            className="text-[0.98rem] font-bold text-ink no-underline hover:text-accent"
+          >
+            {product.name}
+          </Link>
+          <span className="rounded-full bg-well px-2 py-0.5 text-[0.7rem] font-bold tracking-wide text-muted uppercase">
+            {product.category.name}
+          </span>
+        </div>
+        <div className="mb-3 text-[0.82rem] text-muted">
+          {size !== null ? `EU ${size}` : 'One size'} · {formatBDT(product.price)} each
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <QuantityStepper
@@ -48,11 +62,15 @@ export function CartLineItem({
             onChange={onSetQuantity}
           />
           <button type="button" className={LINK_BUTTON} onClick={onRemove}>
+            <Trash2 size={14} aria-hidden="true" />
             Remove
           </button>
         </div>
       </div>
-      <div className="ml-auto font-bold whitespace-nowrap">{formatMinorUnits(lineTotalMinor)}</div>
+
+      <div className="ml-auto font-display text-[1.2rem] font-bold whitespace-nowrap text-ink">
+        {formatMinorUnits(lineTotalMinor)}
+      </div>
     </div>
   );
 }
